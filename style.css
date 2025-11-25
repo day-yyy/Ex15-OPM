@@ -1,0 +1,23 @@
+header {
+    align-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 5rem;
+    padding-bottom: 3rem;
+}
+
+section {
+
+    justify-content: center;
+}
+
+main {
+    background-color: palegoldenrod;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+iframe {
+    display: flex;
+}
